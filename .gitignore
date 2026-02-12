@@ -1,4 +1,7 @@
 secrets_file.py
+secrets*
+*secrets*
+*secret*
 *__pycache__*
 *.private.*
 *private*
